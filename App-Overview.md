@@ -1,7 +1,5 @@
 # RSSFeedReader
 
-## App Overview
-
 In the main screen (Home page), the feeds of the checked sites will be displayed, as shown in figure 1 (without any feeds checked).
 
 ![1](uploads/350d525a02da5049a38c61f6f4958bfb/1.png)
