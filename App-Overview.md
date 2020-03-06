@@ -1,15 +1,5 @@
 # RSSFeedReader
 
-## Team structure and roles
-
-Mingzhen Ao u6527600
-
-Mirhady Dorodjatun u6474009
-
-Yusen Wei u6736425
-
-Zixin Ye u6605822
-
 ## App Overview
 
 In the main screen (Home page), the feeds of the checked sites will be displayed, as shown in figure 1 (without any feeds checked).
