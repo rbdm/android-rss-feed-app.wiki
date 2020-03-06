@@ -1,5 +1,3 @@
-# **Testing Summary**
-
 We wrote 6 test classes for our functions. In the final version, all test cases are passed.
 
 ## ButtonCreateTest
