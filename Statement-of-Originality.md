@@ -1,5 +1,3 @@
-## Statement Originality
-
 # Team members
 I, Mingzhen Ao(u6527600) declare that everything I have submitted in this assignment is entirely my own work, with exceptions given below.
 
