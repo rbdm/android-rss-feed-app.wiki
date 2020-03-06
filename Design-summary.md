@@ -1,5 +1,3 @@
-# Design summary
-
 Mainly, our project contains three parts, namely activity, tools, data.
 ![1](uploads/7204a3cf6da7202a4add1de68efd84d5/1.PNG)
 
