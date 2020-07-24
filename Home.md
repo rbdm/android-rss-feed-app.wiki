@@ -2,7 +2,7 @@
 
 In the main screen (Home page), the feeds of the checked sites will be displayed, as shown in figure 1 (without any feeds checked).
 
-![1](uploads/350d525a02da5049a38c61f6f4958bfb/1.png)
+![1](uploads/350d525a02da5049a38c61f6f4958bfb/1.png | width=100)
 Figure 1: Main screen (without feeds)
 
 On the bottom menu bars, there is a function for returning to Home screen, searched by keyword, and go to “add site” page, “favourites” page, and “sort”.
